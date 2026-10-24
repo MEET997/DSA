@@ -53,7 +53,11 @@ free(fifth);
     sixth->next = NULL;
 
 
-    linklist(head);
+  linklist(head);
 
     //  printf("%d\n",head->data);
+
+
+
+
 }
