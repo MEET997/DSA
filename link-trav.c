@@ -35,6 +35,8 @@ int main()
     fifth->data = 11;
     fifth->next = head;
 
+free(fifth);
+
     head->data = 2;
     head->next = second;
 
@@ -51,7 +53,7 @@ int main()
     sixth->next = NULL ;  
 
 
-    linklist(fifth);
+  linklist(head);
 
    //printf("%d\n",fifth->data);
 
@@ -60,4 +62,8 @@ int main()
 
 
     //  printf("%d\n",head->data);
+
+
+
+
 }
