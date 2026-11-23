@@ -48,10 +48,16 @@ int main()
     third->next = sixth;
 
     sixth->data = 88;
-    sixth->next = NULL;
+    sixth->next = NULL ;  
 
 
     linklist(fifth);
+
+   //printf("%d\n",fifth->data);
+
+
+
+
 
     //  printf("%d\n",head->data);
 }
